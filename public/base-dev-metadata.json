@@ -1,0 +1,15 @@
+{
+  "name": "Base Autopilot",
+  "tagline": "Automate Base trades in three taps.",
+  "description": "Mobile-first app for Base users to link a wallet, create DCA/buy-the-dip strategy drafts, and prepare Builder Code attribution for onchain usage.",
+  "category": "DeFi",
+  "primaryUrl": "https://base-autopilot.vercel.app",
+  "chains": ["base", "base-sepolia"],
+  "wallets": ["Base Account", "Injected"],
+  "builderCodeStatus": "Set this inside Base.dev → Settings → Builder Code after registration.",
+  "screenshotsNeeded": [
+    "Mobile hero + wallet link",
+    "Strategy picker",
+    "Configuration preview"
+  ]
+}
